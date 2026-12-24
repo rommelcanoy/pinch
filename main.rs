@@ -1,4 +1,4 @@
-// Scroll Zoom: Cmd + mouse wheel -> trackpad pinch-zoom gesture, as a menu bar app.
+// Pinch: Cmd + mouse wheel -> trackpad pinch-zoom gesture, as a menu bar app.
 // Build and install: ./build.sh   (the app needs Accessibility permission)
 #![allow(non_upper_case_globals)]
 #![cfg_attr(test, allow(dead_code))]
@@ -193,7 +193,7 @@ fn start_tap_when_trusted() {
             sel("refreshPermission:") => Id, null_mut() => Id, false => bool);
         let tap = CGEventTapCreate(SESSION_TAP, 0, 0, 1 << SCROLL_WHEEL, on_event, null_mut());
         if tap.is_null() {
-            eprintln!("Scroll Zoom: could not create the event tap");
+            eprintln!("Pinch: could not create the event tap");
             return;
         }
         TAP.store(tap, SeqCst);
@@ -338,7 +338,7 @@ unsafe fn build_status_item(this: Id) {
     msg!(Id; item, "retain");
     let button = msg!(Id; item, "button");
     let image = msg!(Id; cls("NSImage"), "imageWithSystemSymbolName:accessibilityDescription:",
-        ns("plus.magnifyingglass") => Id, ns("Scroll Zoom") => Id);
+        ns("plus.magnifyingglass") => Id, ns("Pinch") => Id);
     msg!((); button, "setImage:", image => Id);
     STATUS_BUTTON.store(button, SeqCst);
 
@@ -346,7 +346,7 @@ unsafe fn build_status_item(this: Id) {
     ENABLED_ITEM.store(menu_item(menu, "Zoom with ⌘ Scroll", "toggleEnabled:", "", this), SeqCst);
     msg!((); menu, "addItem:", msg!(Id; cls("NSMenuItem"), "separatorItem") => Id);
     menu_item(menu, "Settings…", "showSettings:", ",", this);
-    menu_item(menu, "Quit Scroll Zoom", "terminate:", "q", null_mut());
+    menu_item(menu, "Quit Pinch", "terminate:", "q", null_mut());
     msg!((); item, "setMenu:", menu => Id);
 }
 
@@ -357,7 +357,7 @@ unsafe fn build_main_menu(app: Id) {
         ns("") => Id, null_mut() => Id, ns("") => Id);
     let sub = msg!(Id; cls("NSMenu"), "new");
     menu_item(sub, "Close Window", "performClose:", "w", null_mut());
-    menu_item(sub, "Quit Scroll Zoom", "terminate:", "q", null_mut());
+    menu_item(sub, "Quit Pinch", "terminate:", "q", null_mut());
     msg!((); holder, "setSubmenu:", sub => Id);
     msg!((); app, "setMainMenu:", bar => Id);
 }
@@ -366,7 +366,7 @@ unsafe fn build_window(this: Id) {
     let win = msg!(Id; msg!(Id; cls("NSWindow"), "alloc"),
         "initWithContentRect:styleMask:backing:defer:",
         Rect(0.0, 0.0, 400.0, 200.0) => Rect, 3 => usize, 2 => usize, false => bool); // titled + closable
-    msg!((); win, "setTitle:", ns("Scroll Zoom") => Id);
+    msg!((); win, "setTitle:", ns("Pinch") => Id);
     msg!((); win, "setReleasedWhenClosed:", false => bool);
     WINDOW.store(win, SeqCst);
 
@@ -382,7 +382,7 @@ unsafe fn build_window(this: Id) {
     let grant = msg!(Id; cls("NSButton"), "buttonWithTitle:target:action:",
         ns("Open Accessibility Settings…") => Id, this => Id, sel("openAccessibility:") => Id);
     let rows = array(&[
-        array(&[warning, label("Scroll Zoom needs Accessibility access to zoom.")]),
+        array(&[warning, label("Pinch needs Accessibility access to zoom.")]),
         array(&[empty, grant]),
         array(&[label("Zoom:"), enabled]),
         array(&[empty, checkbox("Reverse direction", 2, REVERSE.load(SeqCst), this)]),
@@ -438,7 +438,7 @@ extern "C" fn did_finish(this: Id, _sel: Id, _note: Id) {
 
 fn main() {
     unsafe {
-        let class = objc_allocateClassPair(cls("NSObject"), c"ScrollZoomDelegate".as_ptr(), 0);
+        let class = objc_allocateClassPair(cls("NSObject"), c"PinchDelegate".as_ptr(), 0);
         let actions: [(&str, extern "C" fn(Id, Id, Id)); 6] = [
             ("refreshPermission:", refresh_permission),
             ("openAccessibility:", open_accessibility),

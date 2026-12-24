@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="640" viewBox="0 0 1500 640"><rect width="1500" height="640" fill="#fff"/>
+<g transform="translate(122,40)"><g transform="scale(1)">
+<circle cx="100" cy="156" r="26"/><circle cx="156" cy="100" r="26"/>
+<path d="M152 48H208V104M104 208H48V152" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="translate(150,340) scale(0.25)">
+<circle cx="100" cy="156" r="26"/><circle cx="156" cy="100" r="26"/>
+<path d="M152 48H208V104M104 208H48V152" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(240,340) scale(0.125)">
+<circle cx="100" cy="156" r="26"/><circle cx="156" cy="100" r="26"/>
+<path d="M152 48H208V104M104 208H48V152" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(300,340) scale(0.0625)">
+<circle cx="100" cy="156" r="26"/><circle cx="156" cy="100" r="26"/>
+<path d="M152 48H208V104M104 208H48V152" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="140" y="440" width="96" height="96" rx="21" fill="#111"/><g transform="translate(156,456) scale(0.25)" fill="#fff">
+<circle cx="100" cy="156" r="26"/><circle cx="156" cy="100" r="26"/>
+<path d="M152 48H208V104M104 208H48V152" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="264" y="440" width="96" height="96" rx="21" fill="#0a6cf5"/><g transform="translate(280,456) scale(0.25)" fill="#fff">
+<circle cx="100" cy="156" r="26"/><circle cx="156" cy="100" r="26"/>
+<path d="M152 48H208V104M104 208H48V152" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="250" y="590" text-anchor="middle" font-family="Helvetica Neue" font-size="26" font-weight="600">A  Fingertips</text><text x="250" y="620" text-anchor="middle" font-family="Helvetica Neue" font-size="18" fill="#555">Two fingertips spreading a frame apart</text>
+<g transform="translate(622,40)"><g transform="scale(1)">
+<rect x="110" y="76" width="36" height="104" rx="18"/>
+<path d="M192.3 74A84 84 0 0 1 192.3 182M63.7 74A84 84 0 0 0 63.7 182" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></g></g>
+<g transform="translate(650,340) scale(0.25)">
+<rect x="110" y="76" width="36" height="104" rx="18"/>
+<path d="M192.3 74A84 84 0 0 1 192.3 182M63.7 74A84 84 0 0 0 63.7 182" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></g>
+<g transform="translate(740,340) scale(0.125)">
+<rect x="110" y="76" width="36" height="104" rx="18"/>
+<path d="M192.3 74A84 84 0 0 1 192.3 182M63.7 74A84 84 0 0 0 63.7 182" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></g>
+<g transform="translate(800,340) scale(0.0625)">
+<rect x="110" y="76" width="36" height="104" rx="18"/>
+<path d="M192.3 74A84 84 0 0 1 192.3 182M63.7 74A84 84 0 0 0 63.7 182" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></g>
+<rect x="640" y="440" width="96" height="96" rx="21" fill="#111"/><g transform="translate(656,456) scale(0.25)" fill="#fff">
+<rect x="110" y="76" width="36" height="104" rx="18"/>
+<path d="M192.3 74A84 84 0 0 1 192.3 182M63.7 74A84 84 0 0 0 63.7 182" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/></g>
+<rect x="764" y="440" width="96" height="96" rx="21" fill="#0a6cf5"/><g transform="translate(780,456) scale(0.25)" fill="#fff">
+<rect x="110" y="76" width="36" height="104" rx="18"/>
+<path d="M192.3 74A84 84 0 0 1 192.3 182M63.7 74A84 84 0 0 0 63.7 182" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/></g>
+<text x="750" y="590" text-anchor="middle" font-family="Helvetica Neue" font-size="26" font-weight="600">B  Wheel</text><text x="750" y="620" text-anchor="middle" font-family="Helvetica Neue" font-size="18" fill="#555">The scroll wheel pushing the view wider</text>
+<g transform="translate(1122,40)"><g transform="scale(1)">
+<rect x="58" y="40" width="44" height="176" rx="22"/>
+<path d="M146 62A44 44 0 0 1 146 150" fill="none" stroke="#000" stroke-width="40" stroke-linecap="round"/></g></g>
+<g transform="translate(1150,340) scale(0.25)">
+<rect x="58" y="40" width="44" height="176" rx="22"/>
+<path d="M146 62A44 44 0 0 1 146 150" fill="none" stroke="#000" stroke-width="40" stroke-linecap="round"/></g>
+<g transform="translate(1240,340) scale(0.125)">
+<rect x="58" y="40" width="44" height="176" rx="22"/>
+<path d="M146 62A44 44 0 0 1 146 150" fill="none" stroke="#000" stroke-width="40" stroke-linecap="round"/></g>
+<g transform="translate(1300,340) scale(0.0625)">
+<rect x="58" y="40" width="44" height="176" rx="22"/>
+<path d="M146 62A44 44 0 0 1 146 150" fill="none" stroke="#000" stroke-width="40" stroke-linecap="round"/></g>
+<rect x="1140" y="440" width="96" height="96" rx="21" fill="#111"/><g transform="translate(1156,456) scale(0.25)" fill="#fff">
+<rect x="58" y="40" width="44" height="176" rx="22"/>
+<path d="M146 62A44 44 0 0 1 146 150" fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round"/></g>
+<rect x="1264" y="440" width="96" height="96" rx="21" fill="#0a6cf5"/><g transform="translate(1280,456) scale(0.25)" fill="#fff">
+<rect x="58" y="40" width="44" height="176" rx="22"/>
+<path d="M146 62A44 44 0 0 1 146 150" fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round"/></g>
+<text x="1250" y="590" text-anchor="middle" font-family="Helvetica Neue" font-size="26" font-weight="600">C  Letter P</text><text x="1250" y="620" text-anchor="middle" font-family="Helvetica Neue" font-size="18" fill="#555">A P built from a wheel and a zoom arc</text>
+</svg>

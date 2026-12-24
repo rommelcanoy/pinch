@@ -337,8 +337,11 @@ unsafe fn build_status_item(this: Id) {
     let item = msg!(Id; bar, "statusItemWithLength:", -1.0 => f64); // variable length
     msg!(Id; item, "retain");
     let button = msg!(Id; item, "button");
-    let image = msg!(Id; cls("NSImage"), "imageWithSystemSymbolName:accessibilityDescription:",
-        ns("plus.magnifyingglass") => Id, ns("Pinch") => Id);
+    let path = msg!(Id; msg!(Id; cls("NSBundle"), "mainBundle"), "pathForResource:ofType:",
+        ns("MenuIcon") => Id, ns("png") => Id);
+    let image = msg!(Id; msg!(Id; cls("NSImage"), "alloc"), "initWithContentsOfFile:", path => Id);
+    msg!((); image, "setSize:", Size(18.0, 18.0) => Size);
+    msg!((); image, "setTemplate:", true => bool); // macOS tints it for light and dark menu bars
     msg!((); button, "setImage:", image => Id);
     STATUS_BUTTON.store(button, SeqCst);
 

@@ -33,7 +33,13 @@ Pinch fixes that. While you hold **⌘**, it turns each wheel click into a real 
 
 ## Install
 
-Pinch is built from source. You need macOS 13 or later and Rust (`brew install rust`).
+Download **Pinch.dmg** from the [latest release](https://github.com/rommelcanoy/pinch/releases/latest), open it and drag Pinch to Applications. It needs macOS 13 or later on an Apple Silicon Mac.
+
+Pinch is not signed with an Apple Developer ID, so the first launch is blocked: open **System Settings → Privacy & Security** and click **Open Anyway**.
+
+### Build from source
+
+You need Rust (`brew install rust`).
 
 ```bash
 git clone https://github.com/rommelcanoy/pinch.git
